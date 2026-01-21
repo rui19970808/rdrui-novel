@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+/* ページ全体の背景色 */
+body {
+  background-color: #FFFAFA;
+}
+
+/* 小説ページ用 */
+.novel-wrap {
+  font-family: '無心', Arial, メイリオ, sans-serif;
+  color: #936899;
+  line-height: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+/* タイトル */
+.novel-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+}
+
+/* 本文ボックス */
+.novel-box {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 3rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.05);
+}
+
+/* 段落 */
+.novel-box p {
+  margin-bottom: 2rem;
+}
+
+/* 戻るリンク */
+.novel-nav {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.novel-nav a {
+  color: #FF88E5;
+  text-decoration: none;
+}
+
+.novel-nav a:visited {
+  color: #79A5FF;
+}
